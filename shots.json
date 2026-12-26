@@ -1,0 +1,6 @@
+[
+  { "name": "1-arena.jpg", "query": "?screen=arena&a=taktik&b=kestrel&seed=19&leg=1&order=19" },
+  { "name": "2-replay.jpg", "query": "?screen=replay&a=taktik&b=kestrel&seed=19&leg=1&order=5" },
+  { "name": "3-leaderboard.jpg", "query": "?screen=leaderboard&pack=standard" },
+  { "name": "4-compare.jpg", "query": "?screen=compare&filter=flips" }
+]
